@@ -356,3 +356,4 @@ NEXORA includes special dedicated interview modules for required academic activi
 - Interview sessions survive page refreshes via `localStorage` + URL query parameters
 - The SQLite database persists all data between server restarts
 - The AI engine distinguishes clarification requests from actual answers with zero false positives
+- 
